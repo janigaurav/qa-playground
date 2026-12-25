@@ -8,7 +8,7 @@ Everything here is written from the point of view of a test author. If a claim o
 | --- | --- | --- |
 | Dev server | `http://localhost:5173/qa-playground/` | Hot reload, not used by the suite |
 | Preview | `http://127.0.0.1:4173/qa-playground/` | Production build, what the suite runs against |
-| Live | `https://bitwisebro.github.io/qa-playground/` | Deployed artifact |
+| Live | `https://janigaurav.github.io/qa-playground/` | Deployed artifact |
 
 The `/qa-playground/` segment is part of every route. `http://127.0.0.1:4173/` alone is a 404.
 
@@ -127,7 +127,7 @@ Note that `baseURL` already ends with `/qa-playground/`, so a route is passed wi
 ## Selenium
 
 ```java
-driver.get("https://bitwisebro.github.io/qa-playground/modules/forms");
+driver.get("https://janigaurav.github.io/qa-playground/modules/forms");
 
 WebElement email = driver.findElement(By.cssSelector("[data-testid='field-email']"));
 email.sendKeys("not-an-email");

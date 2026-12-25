@@ -47,11 +47,11 @@ export function About() {
         <h2>Source and licence</h2>
         <p>
           The code lives at{' '}
-          <a href="https://github.com/bitwisebro/qa-playground">
-            github.com/bitwisebro/qa-playground
+          <a href="https://github.com/janigaurav/qa-playground">
+            github.com/janigaurav/qa-playground
           </a>{' '}
           and is released under the GNU General Public License v3.0. Built by{' '}
-          <a href="https://github.com/bitwisebro">bitwisebro</a>.
+          <a href="https://github.com/janigaurav">bitwisebro</a>.
         </p>
         <p>
           <Link to="/">Back to the module overview</Link>

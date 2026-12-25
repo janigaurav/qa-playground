@@ -1,13 +1,13 @@
 {
   "info": {
     "name": "QA Playground fixtures",
-    "description": "Read only fixture endpoints published with the static site. Import this collection and run it against https://bitwisebro.github.io/qa-playground/api/ or a local preview.",
+    "description": "Read only fixture endpoints published with the static site. Import this collection and run it against https://janigaurav.github.io/qa-playground/api/ or a local preview.",
     "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
   },
   "variable": [
     {
       "key": "baseUrl",
-      "value": "https://bitwisebro.github.io/qa-playground/api"
+      "value": "https://janigaurav.github.io/qa-playground/api"
     }
   ],
   "item": [
