@@ -2,7 +2,7 @@
 
 A static site for practising test automation. Selectors are stable, delays are declared, data is seeded, and one call resets everything.
 
-Live: <https://bitwisebro.github.io/qa-playground/>
+Live: <https://janigaurav.github.io/qa-playground/>
 
 ## Status
 
